@@ -1,1 +1,152 @@
-d
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <title>LUNAR X — Ultimate Digital Universe</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="logo">LUNAR<span>X</span></div>
+    <p class="side-label">MENU PRINCIPAL</p>
+    <button class="nav active" data-page="dashboard">⌂ Dashboard</button>
+    <button class="nav" data-page="assistant">◈ Assistant IA</button>
+    <button class="nav" data-page="terminal">⌘ Terminal</button>
+    <button class="nav" data-page="network">◎ Réseau</button>
+    <button class="nav" data-page="editor">▣ Code Studio</button>
+    <button class="nav" data-page="notes">▤ Notes</button>
+    <button class="nav" data-page="arcade">♜ Arcade</button>
+    <button class="nav" data-page="settings">⚙ Paramètres</button>
+    <div class="side-bottom">LUNAR X • VERSION 1.0</div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button id="menuToggle">☰</button>
+      <div>
+        <strong>ULTIMATE DIGITAL UNIVERSE</strong>
+        <small id="clock">00:00:00</small>
+      </div>
+      <span class="status"><i></i> SYSTEM ONLINE</span>
+    </header>
+
+    <section id="dashboard" class="page active">
+      <div class="hero">
+        <p class="eyebrow">WELCOME TO THE UNIVERSE</p>
+        <h1>LUNAR <span>X</span></h1>
+        <p>Ton espace numérique. Tes outils. Tes possibilités.</p>
+      </div>
+      <div class="stats">
+        <article class="card"><small>STATUT</small><h2>ONLINE</h2></article>
+        <article class="card"><small>MODULES</small><h2>07</h2></article>
+        <article class="card"><small>VERSION</small><h2>1.0.0</h2></article>
+      </div>
+      <h2 class="section-title">CENTRE DE COMMANDE</h2>
+      <div class="grid">
+        <button class="tile" data-open="assistant">◈<b>Assistant IA</b><small>Assistant local</small></button>
+        <button class="tile" data-open="terminal">⌘<b>Terminal</b><small>Console simulée</small></button>
+        <button class="tile" data-open="network">◎<b>Réseau</b><small>Topologie fictive</small></button>
+        <button class="tile" data-open="editor">▣<b>Code Studio</b><small>Éditeur HTML</small></button>
+        <button class="tile" data-open="notes">▤<b>Notes</b><small>Bloc-notes local</small></button>
+        <button class="tile" data-open="arcade">♜<b>Arcade</b><small>Mini-jeux</small></button>
+      </div>
+    </section>
+
+    <section id="assistant" class="page">
+      <h1>◈ Assistant <span>LUNAR</span></h1>
+      <div class="card chat">
+        <div id="chatMessages" class="messages">
+          <p class="bot">LUNAR AI : Bonjour ! Je suis ton assistant local. Que veux-tu faire ?</p>
+        </div>
+        <form id="chatForm">
+          <input id="chatInput" placeholder="Écris ton message..." autocomplete="off">
+          <button class="primary">ENVOYER</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="terminal" class="page">
+      <h1>⌘ Terminal <span>Console</span></h1>
+      <div class="terminal card">
+        <div id="terminalOutput">LUNAR X TERMINAL [Version 1.0]<br>Console de démonstration. Tape "help".<br></div>
+        <form id="terminalForm">
+          <label>LUNAR $</label>
+          <input id="terminalInput" autocomplete="off" placeholder="help">
+        </form>
+      </div>
+    </section>
+
+    <section id="network" class="page">
+      <h1>◎ Network <span>Monitor</span></h1>
+      <div class="card">
+        <p>Visualisation fictive d'un réseau de démonstration.</p>
+        <div class="network-map">
+          <div class="node">LUNAR SERVER</div>
+          <div class="connection">│</div>
+          <div class="nodes">
+            <div class="node">NODE 01</div>
+            <div class="node">NODE 02</div>
+            <div class="node">NODE 03</div>
+          </div>
+        </div>
+        <p class="green">● Réseau de démonstration actif</p>
+      </div>
+    </section>
+
+    <section id="editor" class="page">
+      <h1>▣ Code <span>Studio</span></h1>
+      <div class="card editor">
+        <label>ÉDITEUR HTML</label>
+        <textarea id="codeInput" spellcheck="false"><h1 style="color:red">Hello LUNAR X!</h1>
+<p>Mon premier projet.</p></textarea>
+        <button id="runCode" class="primary">▶ EXÉCUTER</button>
+        <iframe id="preview" title="Aperçu du code" sandbox></iframe>
+      </div>
+    </section>
+
+    <section id="notes" class="page">
+      <h1>▤ Mes <span>Notes</span></h1>
+      <div class="card">
+        <textarea id="notesInput" placeholder="Écris tes notes ici..."></textarea>
+        <button id="saveNotes" class="primary">SAUVEGARDER</button>
+        <p id="notesStatus"></p>
+      </div>
+    </section>
+
+    <section id="arcade" class="page">
+      <h1>♜ LUNAR <span>Arcade</span></h1>
+      <div class="card">
+        <h2>Test de réaction</h2>
+        <p id="reactionText">Appuie sur démarrer, puis clique quand le bouton devient vert.</p>
+        <button id="reactionButton" class="primary">DÉMARRER</button>
+      </div>
+      <div class="card">
+        <h2>Code Breaker</h2>
+        <p>Devine un nombre entre 1 et 10.</p>
+        <input id="guessInput" type="number" min="1" max="10">
+        <button id="guessButton" class="primary">VÉRIFIER</button>
+        <p id="guessResult"></p>
+      </div>
+    </section>
+
+    <section id="settings" class="page">
+      <h1>⚙ <span>Paramètres</span></h1>
+      <div class="card">
+        <h2>Configuration</h2>
+        <label><input type="checkbox" id="soundToggle"> Activer les sons d'interface</label>
+        <p>Version : 1.0.0</p>
+        <button id="exportData" class="primary">EXPORTER MES NOTES</button>
+      </div>
+    </section>
+
+    <footer>LUNAR X © 2026 — DIGITAL UNIVERSE</footer>
+  </main>
+</div>
+<script src="js/data.js"></script>
+<script src="js/modules.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
